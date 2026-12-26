@@ -2,6 +2,10 @@ services:
   - type: web
     name: twiggy-genie
     runtime: docker
+    repo: https://github.com/DevikaSana/Twiggy_Genie.git
+    branch: main
+    dockerfilePath: ./Dockerfile
+    dockerContext: .
     plan: free
     healthCheckPath: /health
     envVars:

@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+python-dotenv
+pymongo[srv]
+certifi
+mcp>=1.10,<2
+langchain
+langchain-google-genai
+httpx
+pytest
+mongomock
